@@ -15,6 +15,12 @@ https://docs.obniz.io/ja/guides/cloud/hardware-api/websocket-api/
 1. redirect指示があった場合、接続先エンドポイントを切り替える
 1. readyによりデバイス制御が可能な状態となる。
 
+## 設計
+
+https://hackmd.io/@MrBearing/rJ1QXmJp_
+
+
+
 
 
 
