@@ -17,7 +17,7 @@ https://docs.obniz.io/ja/guides/cloud/hardware-api/websocket-api/
 
 ## 設計
 
-https://hackmd.io/@MrBearing/rJ1QXmJp_
+[設計書](https://hackmd.io/@MrBearing/rJ1QXmJp_)
 
 
 
